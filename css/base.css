@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.flex-between{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.base-btn{
+    background:
+linear-gradient(73.56deg, #0D748B -10.13%, #1A0B73 75.49%);
+
+padding: 11px 27px;
+border-radius: 50px;
+font-family: "Nunito Sans", sans-serif;
+font-weight: 700;
+font-size: 13px;
+color: #fff;
+border: none;
+}
+
+.base-btn:hover{
+    cursor: pointer;
+box-shadow: 0px 4px 20px 0px #1A0B7366;
+}
+
+.base-btn:active{
+background:
+linear-gradient(0deg, rgba(24, 21, 75, 0.60) 0%, rgba(24, 21, 75, 0.60) 100%), linear-gradient(74deg, #0D748B -10.13%, #1A0B73 75.49%);
+
+}
